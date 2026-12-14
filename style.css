@@ -403,7 +403,7 @@ section {
 }
 
 .hero::before {
-  content: "19 / SPI";
+  content: "L2 / SPI";
   position: absolute;
   top: 8rem;
   right: 5vw;
